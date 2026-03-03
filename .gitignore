@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.DS_Store
+
+# Logs
+*.log
+
+# Local caches and artifacts
+.pytest_cache/
+.mypy_cache/
+
+# Models 
+models/
+
+# Data
+data/
+
+# Keep only final submission predictions file tracked
+!data/
+data/*
+!data/original/
+data/original/*
+!data/original/testing_data.csv

@@ -1,0 +1,13 @@
+beautifulsoup4
+ipython
+joblib
+matplotlib
+numpy
+pandas
+python-pptx
+requests
+scikit-learn
+seaborn
+tensorflow
+torch
+transformers
