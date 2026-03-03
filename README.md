@@ -112,7 +112,7 @@ fake_news/
 ### 4.1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone [<repo-url>](https://github.com/alexandrade1978/fake-news-transformer-stacking)
 cd fake_news
 ```
 
